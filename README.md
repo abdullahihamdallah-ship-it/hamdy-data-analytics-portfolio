@@ -2,10 +2,20 @@
 
 Welcome to my Data Analytics Portfolio!
 
-This repository showcases my learning journey and practical projects in data analysis. It demonstrates my ability to work with data, clean and organize datasets, perform analysis, and present insights using data visualization tools.
+This repository documents my journey in data analytics through practical projects and hands-on learning. It showcases my ability to organize and clean data, perform analysis, identify patterns, and communicate findings using data analysis and visualization tools.
+
+## Tools and Technologies
+
+- Microsoft Excel
 
 ## Projects
 
 ### Project 1: Sales and Profitability Analysis Using Microsoft Excel
 
-*A practical project exploring sales performance, profitability, discounts, product categories, regions, and customer segments using Microsoft Excel.*
+A practical analysis of sales performance, profitability, discounts, product categories, regions, and customer segments using Microsoft Excel.
+
+[View Project 1](Project-1/)
+
+## About This Portfolio
+
+This portfolio will continue to grow as I develop my analytical skills, explore new tools, and complete more practical projects.
