@@ -6,6 +6,8 @@ This project involves analyzing sales data using Microsoft Excel to understand s
 
 ## Tools Used
 
+- Microsoft Excel
+
 ## Analysis Performed
 
 The following Key Performance Indicators (KPIs) were calculated:
@@ -25,10 +27,10 @@ Pivot tables were used to analyze:
 - Sales and Profit Trends Over Time
 - The Relationship Between Discount and Profit
 
-- ## Key Findings and Insights
+## Key Findings and Insights
 
-- Total sales amounted to $2,139.89.
-- Total profit was $95.17.
+- Total sales amounted to **$2,139.89**.
+- Total profit was **$95.17**.
 - A total of 35 items were sold across 10 orders.
 - The average discount was 12.8%.
 - Technology recorded the highest sales at $1,433.05.
@@ -38,8 +40,9 @@ Pivot tables were used to analyze:
 - Corporate customers generated the highest sales, while Consumer customers generated the highest profit.
 - Higher discounts were associated with lower profits in some transactions.
 
-- ## Conclusion
+## Dashboard Preview
+
+![Excel Dashboard](dashboard.png)
+## Conclusion
+
 This project provided practical experience in using Microsoft Excel for data cleaning, analysis, KPI calculations, Pivot Tables, and dashboard creation. The analysis helped identify sales and profitability patterns across product categories, regions, and customer segments.
-
-
-- Microsoft Excel
